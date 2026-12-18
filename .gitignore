@@ -1,0 +1,14 @@
+build/
+tools/
+*.dll
+*.exe
+*.o
+*.obj
+*.log
+*.zip
+*.7z
+*.orig
+*.pak
+*.PAK
+.vscode/
+.vs/
